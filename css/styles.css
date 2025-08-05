@@ -1,0 +1,14 @@
+body {
+  background-color: #a2b9d0; /* Fondo celeste suave */
+}
+
+button.btn {
+  background-color: #d6e4ec;
+  color: #002b36;
+  transition: 0.2s;
+}
+
+button.btn:hover {
+  background-color: #bed9e5;
+  transform: scale(1.02);
+}
